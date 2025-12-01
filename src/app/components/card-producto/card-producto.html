@@ -1,0 +1,11 @@
+<div class="card">
+  <div class="top">
+    <h3>{{ producto.nombre }}</h3>
+
+    <span *ngIf="producto.enOferta" class="oferta">🔥 Oferta</span>
+  </div>
+
+  <p>{{ producto.descripcion || 'Sin descripción.' }}</p>
+
+  <strong>$ {{ producto.precio }}</strong>
+</div>

@@ -1,0 +1,15 @@
+<header class="header">
+  <h1>Mi Dashboard</h1>
+
+  <nav>
+    <ul *ngIf="menu.length > 0; else noMenu">
+      <li *ngFor="let item of menu">
+        <a href="{{ item.path }}">{{ item.label }}</a>
+      </li>
+    </ul>
+  </nav>
+
+  <ng-template #noMenu>
+    <p>No hay elementos de menú.</p>
+  </ng-template>
+</header>

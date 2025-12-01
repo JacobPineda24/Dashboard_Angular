@@ -1,0 +1,16 @@
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+.oferta {
+  background: #ffe0b2;
+  color: #e65100;
+  padding: 4px 8px;
+  border-radius: 4px;
+}

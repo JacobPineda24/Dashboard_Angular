@@ -1,0 +1,22 @@
+<app-header></app-header>
+
+<main class="container">
+  <app-hero></app-hero>
+
+  <section class="productos">
+    <h2>Productos</h2>
+
+    <div class="grid" *ngIf="productos.length > 0; else vacio">
+      <app-card-producto
+        *ngFor="let p of productos"
+        [producto]="p">
+      </app-card-producto>
+    </div>
+
+    <ng-template #vacio>
+      <p>No hay productos disponibles.</p>
+    </ng-template>
+  </section>
+</main>
+
+<app-footer></app-footer>
